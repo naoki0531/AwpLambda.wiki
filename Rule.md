@@ -1,3 +1,3 @@
 # 開発ルール
 
-[Rule](Rule)
+[Lint](Lint)
