@@ -1,1 +1,1 @@
-Welcome to the AwpLambda wiki!
+[Rule](Rule)
