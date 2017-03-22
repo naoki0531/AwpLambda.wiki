@@ -1,8 +1,8 @@
 # Lint
 
-リンターとしてESLintを利用。
+リンターは`ESLint`を利用
 
-ルールは`airbnb-base`を利用。
+ルールは`airbnb-base`を利用
 
 ## オリジナルルール
 
